@@ -3,7 +3,7 @@ plugins {
     kotlin("plugin.spring") version "2.4.21"
     id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
-    id("org.graalvm.buildtools.native") version "1.1.19"
+    id("org.graalvm.buildtools.native") version "1.1.20"
 }
 
 group = "com.mpalourdio.projects"
