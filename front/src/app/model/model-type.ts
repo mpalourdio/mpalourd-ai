@@ -28,6 +28,10 @@ export const modelTypes: ModelType[] = [
         provider: 'anthropic'
     },
     {
+        name: 'claude-fable-5-2',
+        provider: 'anthropic'
+    },
+    {
         name: 'gpt-4.1-nano',
         temperature: 0.7,
         provider: 'openai'
