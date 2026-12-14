@@ -16,7 +16,7 @@ export interface ModelType {
 
 export const modelTypes: ModelType[] = [
     {
-        name: 'claude-haiku-4-5',
+        name: 'claude-haiku-5-5',
         provider: 'anthropic'
     },
     {
